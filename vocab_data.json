@@ -1,0 +1,1173 @@
+{
+  "words": [
+    {
+      "chinese": "助人为乐",
+      "english": "take pleasure in helping others",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "舍己为人",
+      "english": "sacrifice oneself for others",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "光明磊落",
+      "english": "open and aboveboard / honest and upright",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "忠心耿耿",
+      "english": "loyal and devoted",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "两袖清风",
+      "english": "live a clean and honest life (esp. of officials)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "铁面无私",
+      "english": "impartial and incorruptible",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "谦虚谨慎",
+      "english": "modest and prudent",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "勤能补拙",
+      "english": "diligence can make up for lack of talent",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "四海升平",
+      "english": "peace reigns everywhere",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "国泰民安",
+      "english": "the country prospers and the people are at peace",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "风和日丽",
+      "english": "fine weather with gentle breeze and bright sun",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "人山人海",
+      "english": "huge crowds / packed like sardines",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "门可罗雀",
+      "english": "few visitors; deserted",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "万籁俱寂",
+      "english": "complete silence; dead silence",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "鸡飞狗跳",
+      "english": "chaos / pandemonium",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "乱七八糟",
+      "english": "in a terrible mess / chaotic",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "运筹帷幄",
+      "english": "plan strategy behind the scenes",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "足智多谋",
+      "english": "resourceful and full of stratagems",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "高瞻远瞩",
+      "english": "far-sighted / have vision",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "未雨绸缪",
+      "english": "prepare for a rainy day",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "一箭双雕",
+      "english": "kill two birds with one stone",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "声东击西",
+      "english": "feint to the east and attack in the west",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "掩耳盗铃",
+      "english": "bury one’s head in the sand / self-deception",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "喜出望外",
+      "english": "be overjoyed / pleasantly surprised",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "悲天悯人",
+      "english": "compassionate toward the suffering of mankind",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "怒发冲冠",
+      "english": "be furious / fly into a rage",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "心花怒放",
+      "english": "be over the moon",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "心灰意冷",
+      "english": "lose heart / be disheartened",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "一见钟情",
+      "english": "love at first sight",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "恨之入骨",
+      "english": "hate someone’s guts",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "废寝忘食",
+      "english": "forget to eat and sleep (from studying or working hard)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "孜孜不倦",
+      "english": "work diligently and tirelessly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "悬梁刺股",
+      "english": "study with extreme diligence (lit. tie hair to beam, stab thigh)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "刻苦钻研",
+      "english": "study/work assiduously",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "举一反三",
+      "english": "learn one thing and understand many others",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "温故知新",
+      "english": "review the old to understand the new",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "海阔天空",
+      "english": "vast ocean and open sky → wide open spaces / free and easy",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "风起云涌",
+      "english": "turbulent times; dramatic changes",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "日新月异",
+      "english": "change with each passing day; fast-paced development",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "白驹过隙",
+      "english": "time flies (like a white colt flashing past a crevice)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "昙花一现",
+      "english": "a flash in the pan / short-lived glory",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "沧海桑田",
+      "english": "great changes over time (lit. seas turn into mulberry fields)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "一败涂地",
+      "english": "suffer a crushing defeat",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "功亏一篑",
+      "english": "fall short of success by a small margin",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "画蛇添足",
+      "english": "gild the lily / overdo it",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "班门弄斧",
+      "english": "display one’s slight skill before an expert",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "对牛弹琴",
+      "english": "cast pearls before swine",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "锦上添花",
+      "english": "add flowers to brocade → gild the lily (positive context: enhance something already good)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "雪中送炭",
+      "english": "help in time of need",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "一举成名",
+      "english": "become famous overnight",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "马到成功",
+      "english": "achieve immediate success",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "时来运转",
+      "english": "one’s luck turns for the better",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "否极泰来",
+      "english": "every cloud has a silver lining; after hardship comes relief",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "肝胆相照",
+      "english": "be open-hearted and loyal to each other",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "情同手足",
+      "english": "as close as brothers/sisters",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "志同道合",
+      "english": "share the same ideals and beliefs",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "同甘共苦",
+      "english": "share joys and sorrows",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "推心置腹",
+      "english": "speak frankly from the heart",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "虚与委蛇",
+      "english": "go through the motions; feign friendliness",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "阿谀奉承",
+      "english": "flatter shamelessly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "落井下石",
+      "english": "kick someone when they’re down",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "知足常乐",
+      "english": "contentment brings happiness",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "随遇而安",
+      "english": "accept circumstances calmly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "安贫乐道",
+      "english": "be content with poverty and devoted to one’s principles",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "厚德载物",
+      "english": "virtue supports all things (from I Ching)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "上善若水",
+      "english": "the highest good is like water (Laozi)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "大智若愚",
+      "english": "great wisdom appears as folly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "难得糊涂",
+      "english": "sometimes it’s wise to pretend ignorance",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "宠辱不惊",
+      "english": "remain calm in fortune or disgrace",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "得失随缘",
+      "english": "accept gains and losses as fate",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "顺其自然",
+      "english": "let nature take its course",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "因地制宜",
+      "english": "adapt measures to local conditions",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "因材施教",
+      "english": "teach according to students’ aptitude",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "对症下药",
+      "english": "prescribe the right remedy for the illness",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "有的放矢",
+      "english": "act with a clear purpose",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "事半功倍",
+      "english": "achieve double results with half the effort",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "事倍功半",
+      "english": "get poor returns for great effort",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "步步为营",
+      "english": "advance cautiously, securing each step",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "孤注一掷",
+      "english": "put all your eggs in one basket",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "趁热打铁",
+      "english": "strike while the iron is hot",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "釜底抽薪",
+      "english": "remove the firewood from under the pot → address the root cause",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "光阴似箭",
+      "english": "time flies like an arrow",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "岁月如梭",
+      "english": "years pass like a shuttle",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "物是人非",
+      "english": "things remain but people change",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "今非昔比",
+      "english": "things are not what they used to be",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "日积月累",
+      "english": "accumulate gradually over time",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "转瞬即逝",
+      "english": "vanish in the blink of an eye",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "时不我待",
+      "english": "time and tide wait for no man",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "机不可失",
+      "english": "opportunity knocks but once",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "时过境迁",
+      "english": "circumstances have changed with time",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "走投无路",
+      "english": "be at the end of one’s rope",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "进退维谷",
+      "english": "be caught between a rock and a hard place",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "腹背受敌",
+      "english": "be attacked from front and rear",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "内忧外患",
+      "english": "internal unrest and external threats",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "危在旦夕",
+      "english": "on the brink of disaster",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "岌岌可危",
+      "english": "hanging by a thread",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "四面楚歌",
+      "english": "be besieged on all sides",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "屋漏偏逢连夜雨",
+      "english": "it never rains but it pours",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "祸不单行",
+      "english": "misfortunes never come singly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "飞来横祸",
+      "english": "sudden unexpected disaster",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "柳暗花明",
+      "english": "light at the end of the tunnel",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "绝处逢生",
+      "english": "escape from a desperate situation",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "峰回路转",
+      "english": "a sudden turn for the better",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "拨云见日",
+      "english": "the clouds part to reveal the sun → truth emerges",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "苦尽甘来",
+      "english": "after bitterness comes sweetness",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "东山再起",
+      "english": "make a comeback",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "卷土重来",
+      "english": "return with renewed strength",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "旗开得胜",
+      "english": "win a victory right from the start",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "功成名就",
+      "english": "achieve fame and success",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "平步青云",
+      "english": "rise rapidly in one’s career",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "刚愎自用",
+      "english": "stubborn and self-opinionated",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "优柔寡断",
+      "english": "indecisive",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "心直口快",
+      "english": "speak one’s mind frankly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "口是心非",
+      "english": "say one thing but mean another",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "表里如一",
+      "english": "be consistent inside and out",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "老奸巨猾",
+      "english": "crafty and cunning (often of older people)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "少不更事",
+      "english": "young and inexperienced",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "泰然自若",
+      "english": "remain calm and composed",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "心平气和",
+      "english": "calm and peaceful",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "山清水秀",
+      "english": "picturesque landscape with clear waters and green hills",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "鸟语花香",
+      "english": "birds singing and flowers fragrant → idyllic spring scene",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "电闪雷鸣",
+      "english": "thunder and lightning",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "风雨交加",
+      "english": "wind and rain raging together → stormy weather / turbulent times",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "星罗棋布",
+      "english": "scattered like stars or chess pieces → widely distributed",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "万紫千红",
+      "english": "a riot of colors (esp. spring blossoms)",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "秋高气爽",
+      "english": "crisp and clear autumn weather",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "冰天雪地",
+      "english": "a world of ice and snow",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "指鹿为马",
+      "english": "call a deer a horse → deliberately distort the truth",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "画饼充饥",
+      "english": "draw a cake to satisfy hunger → false hope",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "望梅止渴",
+      "english": "quench thirst by thinking of plums → wishful thinking",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "滥竽充数",
+      "english": "pass off fake as genuine; fill a position without qualification",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "狐假虎威",
+      "english": "bully others by borrowing someone else’s power",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "井底之蛙",
+      "english": "frog in a well → narrow-minded person",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "夜郎自大",
+      "english": "arrogant due to ignorance",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "自欺欺人",
+      "english": "deceive oneself and others",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "纸上谈兵",
+      "english": "armchair strategy; theory without practice",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "一心一意",
+      "english": "wholeheartedly",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "三心二意",
+      "english": "half-hearted; indecisive",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "四通八达",
+      "english": "well-connected; accessible from all directions",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "五湖四海",
+      "english": "all corners of the country/world",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "七上八下",
+      "english": "extremely anxious/nervous",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "十全十美",
+      "english": "perfect in every way",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "百折不挠",
+      "english": "indomitable; never give up despite setbacks",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "千篇一律",
+      "english": "monotonous; all the same",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "万无一失",
+      "english": "foolproof; absolutely safe",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    },
+    {
+      "chinese": "风风火火",
+      "english": "in a great hurry; full of energy",
+      "zhWeight": 10,
+      "enWeight": 10,
+      "zhLastUsed": 0,
+      "enLastUsed": 0
+    }
+  ],
+  "lastUsedIndex": -1
+}

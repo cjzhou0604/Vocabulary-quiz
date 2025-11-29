@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>词汇学习管理系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .main-menu {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .quiz-area {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 20px auto;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+
+        .word-display {
+            font-size: 28px;
+            margin: 20px 0;
+            color: #333;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .translation {
+            font-size: 24px;
+            margin: 20px 0;
+            color: #666;
+            min-height: 40px;
+        }
+
+        .choice-buttons {
+            margin: 20px 0;
+        }
+
+        .choice-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .choice-btn.familiar {
+            background: #4CAF50;
+        }
+
+        .choice-btn.strange {
+            background: #f44336;
+        }
+
+        .vocab-list {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px auto;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        .vocab-item {
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .vocab-item.high {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+        }
+
+        .vocab-item.medium {
+            background: #fff8e1;
+            border-left: 5px solid #ff9800;
+        }
+
+        .vocab-item.low {
+            background: #e8f5e8;
+            border-left: 5px solid #4CAF50;
+        }
+
+        .vocab-text {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .vocab-translation {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .edit-btn {
+            background: #2196F3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            float: right;
+            margin-bottom: 20px;
+        }
+
+        .edit-mode {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        .edit-form {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .edit-input {
+            flex: 1;
+            min-width: 200px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .back-btn {
+            background: #999;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .import-section {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f0f8ff;
+            border-radius: 10px;
+        }
+
+        .file-input {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: white;
+        }
+
+        .json-preview {
+            margin-top: 15px;
+            padding: 10px;
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            max-height: 200px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 12px;
+        }
+
+        .status-message {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .status-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        @media (max-width: 768px) {
+            .main-menu {
+                padding: 20px 10px;
+            }
+            
+            .btn {
+                padding: 12px 20px;
+                font-size: 14px;
+                margin: 5px;
+            }
+            
+            .quiz-area {
+                padding: 20px;
+            }
+            
+            .word-display {
+                font-size: 24px;
+            }
+            
+            .translation {
+                font-size: 20px;
+            }
+            
+            .edit-input {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="mainMenu" class="main-menu">
+            <h1 style="margin-bottom: 40px; color: #333;">词汇学习管理系统</h1>
+            <button class="btn" onclick="startQuiz('zh-en')">随机检测（中→英）</button>
+            <button class="btn" onclick="startQuiz('en-zh')">随机检测（英→中）</button>
+            <button class="btn" onclick="showVocabList()">查看词汇表</button>
+        </div>
+
+        <div id="quizArea" class="quiz-area" style="display: none;">
+            <h2 id="quizTitle">随机检测</h2>
+            <div id="wordDisplay" class="word-display" onclick="showTranslation()">点击显示翻译</div>
+            <div id="translation" class="translation"></div>
+            <div id="choiceButtons" class="choice-buttons" style="display: none;">
+                <button class="choice-btn familiar" onclick="recordResponse('familiar')">熟悉</button>
+                <button class="choice-btn strange" onclick="recordResponse('strange')">陌生</button>
+            </div>
+            <button class="back-btn" onclick="showMainMenu()">返回主菜单</button>
+        </div>
+
+        <div id="vocabList" class="vocab-list" style="display: none;">
+            <button class="edit-btn" onclick="toggleEditMode()">编辑</button>
+            <h2>词汇表</h2>
+            <div id="vocabItems"></div>
+            <div id="editMode" class="edit-mode" style="display: none;">
+                <h3>编辑词汇</h3>
+                <div class="edit-form">
+                    <input type="text" id="newChinese" class="edit-input" placeholder="中文">
+                    <input type="text" id="newEnglish" class="edit-input" placeholder="英文">
+                    <button class="btn" onclick="addVocab()">添加</button>
+                </div>
+                
+                <div class="import-section">
+                    <h4>JSON导入</h4>
+                    <input type="file" id="jsonFile" class="file-input" accept=".json" onchange="handleFileSelect(event)">
+                    <div id="jsonPreview" class="json-preview" style="display: none;"></div>
+                    <button class="btn" onclick="importFromJson()" style="margin-top: 10px;">导入JSON</button>
+                    <button class="btn" onclick="exportToJson()" style="margin-top: 10px; background: #ff9800;">导出JSON</button>
+                </div>
+                
+                <div id="editVocabItems"></div>
+            </div>
+            <button class="back-btn" onclick="showMainMenu()">返回主菜单</button>
+        </div>
+        
+        <div id="statusMessage" class="status-message" style="display: none;"></div>
+    </div>
+
+    <script>
+        // 初始化词汇数据
+        let vocabData = {
+            words: [],
+            lastUsedIndex: -1
+        };
+
+        // 显示状态消息
+        function showStatus(message, isSuccess = true) {
+            const statusDiv = document.getElementById('statusMessage');
+            statusDiv.textContent = message;
+            statusDiv.className = `status-message ${isSuccess ? 'status-success' : 'status-error'}`;
+            statusDiv.style.display = 'block';
+            
+            setTimeout(() => {
+                statusDiv.style.display = 'none';
+            }, 3000);
+        }
+
+        // 从本地存储加载数据
+        function loadFromLocalStorage() {
+            const saved = localStorage.getItem('vocabData');
+            if (saved) {
+                try {
+                    vocabData = JSON.parse(saved);
+                    return true;
+                } catch (e) {
+                    console.error('本地存储数据解析失败:', e);
+                    return false;
+                }
+            }
+            return false;
+        }
+
+        // 从JSON文件加载数据
+        async function loadFromJsonFile() {
+            try {
+                const response = await fetch('vocab_data.json');
+                if (response.ok) {
+                    const data = await response.json();
+                    vocabData = data;
+                    saveVocabData(); // 保存到本地存储
+                    return true;
+                } else {
+                    console.log('vocab_data.json 文件不存在或无法访问');
+                    return false;
+                }
+            } catch (error) {
+                console.error('加载 vocab_data.json 失败:', error);
+                return false;
+            }
+        }
+
+        // 初始化数据
+        async function initializeData() {
+            // 首先尝试从本地存储加载
+            if (!loadFromLocalStorage()) {
+                // 如果本地存储没有数据，则尝试从JSON文件加载
+                const loaded = await loadFromJsonFile();
+                if (!loaded) {
+                    // 如果JSON文件也不存在，则使用默认数据
+                    vocabData = {
+                        words: [
+                            { chinese: "苹果", english: "apple", zhWeight: 0, enWeight: 0, zhLastUsed: 0, enLastUsed: 0 },
+                            { chinese: "电脑", english: "computer", zhWeight: 0, enWeight: 0, zhLastUsed: 0, enLastUsed: 0 },
+                            { chinese: "书", english: "book", zhWeight: 0, enWeight: 0, zhLastUsed: 0, enLastUsed: 0 },
+                            { chinese: "水", english: "water", zhWeight: 0, enWeight: 0, zhLastUsed: 0, enLastUsed: 0 },
+                            { chinese: "房子", english: "house", zhWeight: 0, enWeight: 0, zhLastUsed: 0, enLastUsed: 0 }
+                        ],
+                        lastUsedIndex: -1
+                    };
+                    saveVocabData(); // 保存到本地存储
+                }
+            }
+        }
+
+        // 保存数据到本地存储
+        function saveVocabData() {
+            localStorage.setItem('vocabData', JSON.stringify(vocabData));
+        }
+
+        // 显示主菜单
+        function showMainMenu() {
+            document.getElementById('mainMenu').style.display = 'block';
+            document.getElementById('quizArea').style.display = 'none';
+            document.getElementById('vocabList').style.display = 'none';
+        }
+
+        // 开始测验
+        function startQuiz(mode) {
+            document.getElementById('mainMenu').style.display = 'none';
+            document.getElementById('quizArea').style.display = 'block';
+            document.getElementById('vocabList').style.display = 'none';
+            
+            document.getElementById('quizTitle').textContent = mode === 'zh-en' ? '随机检测（中→英）' : '随机检测（英→中）';
+            
+            nextWord(mode);
+        }
+
+        // 获取下一个单词
+        function nextWord(mode) {
+            let words = vocabData.words;
+            if (words.length === 0) {
+                document.getElementById('wordDisplay').textContent = '词汇表为空';
+                document.getElementById('translation').textContent = '';
+                document.getElementById('choiceButtons').style.display = 'none';
+                return;
+            }
+            
+            let weights = [];
+            
+            // 计算权重
+            for (let i = 0; i < words.length; i++) {
+                let weight = 0;
+                if (mode === 'zh-en') {
+                    weight = words[i].zhWeight + (Date.now() - words[i].zhLastUsed) / 3600000; // 距离上次使用时间权重
+                } else {
+                    weight = words[i].enWeight + (Date.now() - words[i].enLastUsed) / 3600000;
+                }
+                
+                // 确保不是上一个词（避免连续出现）
+                if (i === vocabData.lastUsedIndex) {
+                    weight = 0; // 设置为0避免被选中
+                }
+                
+                weights.push(weight);
+            }
+            
+            // 随机选择
+            let totalWeight = weights.reduce((sum, w) => sum + w, 0);
+            if (totalWeight === 0) {
+                // 如果总权重为0，则随机选择一个非上一个词的单词
+                let availableIndices = words.map((_, i) => i).filter(i => i !== vocabData.lastUsedIndex);
+                if (availableIndices.length === 0) availableIndices = [0]; // 防止空数组
+                let randomIndex = availableIndices[Math.floor(Math.random() * availableIndices.length)];
+                showWord(words[randomIndex], mode, randomIndex);
+                return;
+            }
+            
+            let randomValue = Math.random() * totalWeight;
+            let cumulativeWeight = 0;
+            let selectedIndex = 0;
+            
+            for (let i = 0; i < weights.length; i++) {
+                cumulativeWeight += weights[i];
+                if (randomValue <= cumulativeWeight) {
+                    selectedIndex = i;
+                    break;
+                }
+            }
+            
+            showWord(words[selectedIndex], mode, selectedIndex);
+        }
+
+        // 显示单词
+        function showWord(word, mode, index) {
+            let displayText = mode === 'zh-en' ? word.chinese : word.english;
+            document.getElementById('wordDisplay').textContent = displayText;
+            document.getElementById('translation').textContent = '';
+            document.getElementById('choiceButtons').style.display = 'none';
+            
+            // 更新最后使用记录
+            if (mode === 'zh-en') {
+                vocabData.words[index].zhLastUsed = Date.now();
+            } else {
+                vocabData.words[index].enLastUsed = Date.now();
+            }
+            vocabData.lastUsedIndex = index;
+        }
+
+        // 显示翻译
+        function showTranslation() {
+            let currentMode = document.getElementById('quizTitle').textContent.includes('中→英') ? 'zh-en' : 'en-zh';
+            let displayText = document.getElementById('wordDisplay').textContent;
+            
+            let word = vocabData.words.find(w => 
+                (currentMode === 'zh-en' && w.chinese === displayText) ||
+                (currentMode === 'en-zh' && w.english === displayText)
+            );
+            
+            if (word) {
+                let translation = currentMode === 'zh-en' ? word.english : word.chinese;
+                document.getElementById('translation').textContent = translation;
+                document.getElementById('choiceButtons').style.display = 'block';
+            }
+        }
+
+        // 记录响应
+        function recordResponse(response) {
+            let currentMode = document.getElementById('quizTitle').textContent.includes('中→英') ? 'zh-en' : 'en-zh';
+            let displayText = document.getElementById('wordDisplay').textContent;
+            
+            let word = vocabData.words.find(w => 
+                (currentMode === 'zh-en' && w.chinese === displayText) ||
+                (currentMode === 'en-zh' && w.english === displayText)
+            );
+            
+            if (word) {
+                if (response === 'strange') {
+                    if (currentMode === 'zh-en') {
+                        word.zhWeight += 1;
+                    } else {
+                        word.enWeight += 1;
+                    }
+                } else {
+                    if (currentMode === 'zh-en') {
+                        word.zhWeight = Math.max(0, word.zhWeight - 0.5);
+                    } else {
+                        word.enWeight = Math.max(0, word.enWeight - 0.5);
+                    }
+                }
+            }
+            
+            saveVocabData();
+            
+            // 延迟进入下一个单词
+            setTimeout(() => {
+                nextWord(currentMode);
+            }, 1000);
+        }
+
+        // 显示词汇表
+        function showVocabList() {
+            document.getElementById('mainMenu').style.display = 'none';
+            document.getElementById('quizArea').style.display = 'none';
+            document.getElementById('vocabList').style.display = 'block';
+            
+            renderVocabList();
+        }
+
+        // 渲染词汇表
+        function renderVocabList() {
+            let vocabItems = document.getElementById('vocabItems');
+            vocabItems.innerHTML = '';
+            
+            vocabData.words.forEach((word, index) => {
+                let maxWeight = Math.max(word.zhWeight, word.enWeight);
+                let weightClass = 'low';
+                if (maxWeight > 5) weightClass = 'high';
+                else if (maxWeight > 2) weightClass = 'medium';
+                
+                let item = document.createElement('div');
+                item.className = `vocab-item ${weightClass}`;
+                item.innerHTML = `
+                    <div class="vocab-text">${word.chinese}</div>
+                    <div class="vocab-translation">→ ${word.english}</div>
+                    <div>权重: ${maxWeight.toFixed(1)}</div>
+                `;
+                vocabItems.appendChild(item);
+            });
+        }
+
+        // 切换编辑模式
+        function toggleEditMode() {
+            let editMode = document.getElementById('editMode');
+            if (editMode.style.display === 'none') {
+                editMode.style.display = 'block';
+                renderEditList();
+            } else {
+                editMode.style.display = 'none';
+            }
+        }
+
+        // 渲染编辑列表
+        function renderEditList() {
+            let editItems = document.getElementById('editVocabItems');
+            editItems.innerHTML = '';
+            
+            vocabData.words.forEach((word, index) => {
+                let item = document.createElement('div');
+                item.className = 'vocab-item low';
+                item.innerHTML = `
+                    <div>
+                        <input type="text" class="edit-input" value="${word.chinese}" data-index="${index}" data-field="chinese">
+                        <input type="text" class="edit-input" value="${word.english}" data-index="${index}" data-field="english">
+                    </div>
+                    <button class="choice-btn strange" onclick="deleteVocab(${index})">删除</button>
+                `;
+                editItems.appendChild(item);
+            });
+        }
+
+        // 添加词汇
+        function addVocab() {
+            let chinese = document.getElementById('newChinese').value.trim();
+            let english = document.getElementById('newEnglish').value.trim();
+            
+            if (chinese && english) {
+                vocabData.words.push({
+                    chinese: chinese,
+                    english: english,
+                    zhWeight: 10, // 新词权重设为最高
+                    enWeight: 10,
+                    zhLastUsed: 0,
+                    enLastUsed: 0
+                });
+                
+                document.getElementById('newChinese').value = '';
+                document.getElementById('newEnglish').value = '';
+                
+                saveVocabData();
+                renderVocabList();
+                renderEditList();
+            }
+        }
+
+        // 删除词汇
+        function deleteVocab(index) {
+            vocabData.words.splice(index, 1);
+            saveVocabData();
+            renderVocabList();
+            renderEditList();
+        }
+
+        // 处理文件选择
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (file && file.type === 'application/json') {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    try {
+                        const content = e.target.result;
+                        document.getElementById('jsonPreview').textContent = content;
+                        document.getElementById('jsonPreview').style.display = 'block';
+                    } catch (error) {
+                        alert('读取文件时出错: ' + error.message);
+                    }
+                };
+                reader.readAsText(file);
+            } else {
+                alert('请选择有效的JSON文件');
+            }
+        }
+
+        // 导入JSON数据
+        function importFromJson() {
+            const jsonText = document.getElementById('jsonPreview').textContent;
+            if (!jsonText) {
+                alert('请先选择JSON文件');
+                return;
+            }
+
+            try {
+                const importedData = JSON.parse(jsonText);
+                
+                // 验证数据格式
+                if (!importedData.words || !Array.isArray(importedData.words)) {
+                    alert('JSON格式无效：缺少words数组');
+                    return;
+                }
+
+                // 验证每个词汇项的格式
+                for (let word of importedData.words) {
+                    if (!word.chinese || !word.english) {
+                        alert('JSON格式无效：词汇项缺少chinese或english字段');
+                        return;
+                    }
+                    
+                    // 设置默认值
+                    word.zhWeight = word.zhWeight || 0;
+                    word.enWeight = word.enWeight || 0;
+                    word.zhLastUsed = word.zhLastUsed || 0;
+                    word.enLastUsed = word.enLastUsed || 0;
+                }
+
+                // 合并数据
+                vocabData.words = [...vocabData.words, ...importedData.words];
+                
+                saveVocabData();
+                renderVocabList();
+                renderEditList();
+                
+                alert('JSON数据导入成功！');
+                document.getElementById('jsonFile').value = '';
+                document.getElementById('jsonPreview').style.display = 'none';
+            } catch (error) {
+                alert('JSON格式无效: ' + error.message);
+            }
+        }
+
+        // 导出JSON数据
+        function exportToJson() {
+            const dataStr = JSON.stringify(vocabData, null, 2);
+            const dataBlob = new Blob([dataStr], {type: 'application/json'});
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'vocab_data.json';
+            link.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // 页面加载时初始化
+        window.onload = async function() {
+            await initializeData();
+            showStatus('数据加载完成', true);
+        };
+    </script>
+</body>
+
+
