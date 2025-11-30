@@ -148,8 +148,8 @@
             padding: 10px 20px;
             border-radius: 15px;
             cursor: pointer;
-            float: right;
-            margin-bottom: 20px;
+            //float: right;
+            //margin-bottom: 20px;
         }
 
         .edit-mode {
@@ -181,7 +181,26 @@
             padding: 10px 20px;
             border-radius: 15px;
             cursor: pointer;
-            margin-top: 20px;
+            //margin-top: 20px;
+        }
+
+        .vocab-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .vocab-header h2 {
+            margin: 0;
+            font-size: 24px;
+            color: #333;
+        }
+
+        /* 按钮组靠右 */
+        .vocab-header-buttons {
+            display: flex;
+            gap: 10px;
         }
 
         .import-section {
@@ -280,8 +299,13 @@
         </div>
 
         <div id="vocabList" class="vocab-list" style="display: none;">
-            <button class="edit-btn" onclick="toggleEditMode()">编辑</button>
-            <h2>词汇表</h2>
+            <div class="vocab-header">
+                <h2>词汇表</h2>
+                <div class="vocab-header-buttons">
+                    <button class="back-btn" onclick="showMainMenu()">返回主菜单</button>
+                    <button class="edit-btn" onclick="toggleEditMode()">编辑</button>
+                </div>
+            </div>
             <div id="vocabItems"></div>
             <div id="editMode" class="edit-mode" style="display: none;">
                 <h3>编辑词汇</h3>
@@ -301,7 +325,6 @@
                 
                 <div id="editVocabItems"></div>
             </div>
-            <button class="back-btn" onclick="showMainMenu()">返回主菜单</button>
         </div>
         
         <div id="statusMessage" class="status-message" style="display: none;"></div>
@@ -525,7 +548,7 @@
             // 延迟进入下一个单词
             setTimeout(() => {
                 nextWord(currentMode);
-            }, 1000);
+            }, 200);
         }
 
         // 显示词汇表
@@ -563,9 +586,13 @@
         function toggleEditMode() {
             let editMode = document.getElementById('editMode');
             if (editMode.style.display === 'none') {
+                // 进入编辑模式 - 隐藏词汇列表，显示编辑界面
+                vocabItems.style.display = 'none';
                 editMode.style.display = 'block';
                 renderEditList();
             } else {
+                // 退出编辑模式 - 显示词汇列表，隐藏编辑界面
+                vocabItems.style.display = 'block';
                 editMode.style.display = 'none';
             }
         }
@@ -706,6 +733,5 @@
         };
     </script>
 </body>
-
 
 
